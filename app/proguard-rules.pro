@@ -1,0 +1,2 @@
+-dontwarn kotlinx.**
+-keepclassmembers class com.shahriyar.nirmol.core.** { *; }
